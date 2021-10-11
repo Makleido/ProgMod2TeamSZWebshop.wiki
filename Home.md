@@ -1,4 +1,6 @@
-# ProgMod2 Projekt: Számítás Technikai Webshop
+# Számítás Technikai Webshop
+
+
 
 ## Koncepció
 
