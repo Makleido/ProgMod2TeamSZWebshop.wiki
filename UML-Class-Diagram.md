@@ -1,5 +1,3 @@
-# UML Class Diagram
-
 ![Class Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/WebShopClassDiaEredetiJavított.drawio.png)
 
 Minden Private, ami public/protected, jelezve van
