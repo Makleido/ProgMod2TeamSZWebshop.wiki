@@ -1,5 +1,3 @@
-# Design terv
-
 ![HomePage](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/Design/HomePage.PNG)
 
 * HomePage
