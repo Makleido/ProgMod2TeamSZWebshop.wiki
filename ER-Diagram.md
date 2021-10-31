@@ -21,7 +21,7 @@
 |  | Szamla | Boolean |  |
 |  | BeszerzesDatuma | Date |  |
 |  | BeszerzesID | int | egyedi |
-| Vevo | VevoID | Int |  |
+| Vevo | VevoID | Int | egyedi |
 |  | Nev | VarChar |  |
 |  | SzamlazasiCim | Int | composite |
 |  | CegNev | VarChar |  |
