@@ -1,47 +1,55 @@
-# Adat struktúra
+# [ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
 ![ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
-* Termék
-    * Név - egyedi
-    * leírás
-    * kép - több lehet
-    * ár
-    * készleten - számolt
-* Partner
-    * Adószám - egyedi
-    * Partnernév
-    * Elérhetőség - több lehet
-    * Kapcsolat
-    * beszerzés
-        * Egységár
-        * Mennyiség
-        * Számla
-        * Beszerzés Dátuma
-* Vevő
-    * VevőID - egyedi
-    * Név
-    * Számlázási Cím
-    * Cégnév
-    * Adószám
-    * Törzsvásárló
-    * Vásárlás
-        * Vásárlás Dátuma
-        * Számla
-        * Fizetési mód
-        * Sorszám - egyedi
-        * Mennyiség
-        * Egységár
-* Szervíz
-    * Szervíznév
-    * Elérhetőség
-* Gyártó
-    * Név
-    * Weboldal/Elérhetőség
-    * Gyártói Garancia
-    * GyártóID
-* Kategória
-    * Alkategória
-        * AlkategóriaNév
-    * Kategória
-        * KategóriaNév
+***
+
+| ENTITY | ATTRIBUTE | TYPE | OTHER |
+| ------ | --------- | ---- | ----- |
+| Termek | Nev | VarChar | egyedi |
+|  | Leiras | VarChar |  |
+|  | Kep | VarChar | URL cím string |
+|  | Ar | Int |  |
+|  | Keszleten | Boolean | Számolt |
+|  | TermekKategoriaIDs | Int | egyedi |
+| Partner | PartnerAdoszam | Int | egyedi |
+|  | PartnerNev | VarChar |  |
+|  | Elerhetoseg | VarChar | többértékű |
+|  | Beszerzes | Int | composite |
+| BESZERZES | EgysegAr | Int |  |
+|  | Mennyiseg | Int |  |
+|  | Szamla | Boolean |  |
+|  | BeszerzesDatuma | Date |  |
+|  | BeszerzesID | int | egyedi |
+| Vevo | VevoID | Int |  |
+|  | Nev | VarChar |  |
+|  | SzamlazasiCim | Int | composite |
+|  | CegNev | VarChar |  |
+|  | VevoAdoszam | Int | egyedi |
+|  | Torzsvasarlo | Boolean |  |
+|  | VasarlasIDs | Int | egyedi |
+| SZAMLAZASICIM | IRSzam | Char |  |
+|  | Varos | VarChar |  |
+|  | UtcaHSzam | VarChar |  |
+|  | Egyeb | VarChar |  |
+|  | SzamCimID | Int | egyedi |
+| VASARLAS | VasarlasDate | Date |  |
+|  | Szamla | Boolean |  |
+|  | FizetesiMod | VarChar |  |
+|  | Sorszam | Int | egyedi |
+|  | Mennyiseg | Int |  |
+|  | EgysegAr | Int |  
+| Szerviz | SzervizNev | VarChar |  |
+|  | Elerhetoseg | VarChar |  |
+| Gyarto | GyartoNev | VarChar |  |
+|  | Weboldal | VarChar |  |
+|  | Elerhetoseg | VarChar |  |
+|  | GyartoiGarancia | Boolean |  |
+| Kategoria | KategoriaID | Int | egyedi |
+|  | KategoriaNev | VarChar |  |
+
+***
+
+| Back to Home |
+| ---- |
+| [Home](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki) |
