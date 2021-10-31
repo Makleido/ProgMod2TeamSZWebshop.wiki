@@ -29,6 +29,5 @@
 
 ***
 
-| Back to Home |
+| [Back to Home](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki) |
 | ---- |
-| [Home](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki) |
