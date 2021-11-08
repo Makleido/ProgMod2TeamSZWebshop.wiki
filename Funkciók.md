@@ -3,4 +3,5 @@
 
 ***
 
-|  |
+| [Back to Home](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki) |
+| ---- |
