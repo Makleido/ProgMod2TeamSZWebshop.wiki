@@ -1,6 +1,17 @@
 | Megnevezés | Feladata | Használata | Hozzáférés (User/Admin) | Megtekintés |
 | ---------- | -------- | ---------- | ----------------------- | ----------- |
-|  |  |  |  |  |
+| Regisztráció | Felhasználók regisztrációja név-email-jelszóval | Meg kell adni egy felhasználó nevet, emailt és jelszót, amit titkosít és ellenőriz hogy létezik-e már, ha nem akkor menti a program | USER | [Regisztráció kép]() |
+| Bejelentkezés | Felhasználók bejelentkezhettnek név-jelszó párossal, ugyan így az admin is | Be kell adni a felhasználó nevet és jelszót amit titkosít, ellenőriz a program és vissza adja a profilt ha felhasználó, és az admin felületet ha admin | USER/ADMIN | [Bejelentkezés kép]() |
+| Termékek létrehozása | Létre lehet hozni egy adott terméket | a termékek tulajdonságaiak megadásával létrehoz egy termék egyedet amit ment | ADMIN | [Termékek létrehozása kép]() |
+| Partnerek létrehozása | Létre lehet hozni egy adott partner egyedet | a partnerek tulajdonságainak megadásával létrehoz egy partnert, amit elment és olvasható | ADMIN | [Partnerek létrehozása kép]() |
+| Gyártók létrehozása | Létre lehet hozni egy adott gyártó egyedet | a gyártók tulajdonságainak megadásával létrehozható és menthető egyed | ADMIN | [Gyártók létrehozása kép]() |
+| Szervízek létrehozása | Létre lehet hozni egy adott szervíz egyedet | a szervízek adatainak megaadásával lehet létrehozni szervíz egyedeket az adatbázisba | ADMIN | [Szervízek létrehozása kép]() |
+| Termékek listázása | az admin megnézheti a termékek listáját így | egy gombra kattintva másik oldalon kilistázza a termékeket | ADMIN | [Termékek listázása kép]() |
+| Partnerek listázása | az admin megnézheti a partnerek listáját így | egy gombra kattintva másik oldalon kilistázza a partnereket | ADMIN | [Partnerek listázása kép]() |
+| Gyártók listázása | az admin megnézheti a gyártók listáját így | egy gombra kattintva másik oldalon kilistázza a gyártókat | ADMIN | [gyártók listázása kép]() |
+| Szervízek listázása | az admin megnézheti a szervízek listáját így | egy gombra kattintva másik oldalon kilistázza a szervízeket | ADMIN | [Szervízek listázása kép]() |
+| Termékek megtekintése | a főoldalaknál meg lehet tekinteni a termékeket amik fel vannak töltve | a termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük | USER | [Termékek oldala kép]() |
+| Menüpontok működése | Működnek a menüpontok és lehet lépkedni a weblapon | a menüpontokra kattintva tudunk navigálni | USER | [Főoldal kép]() |
 
 ***
 
