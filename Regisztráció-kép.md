@@ -1,0 +1,1 @@
+Regisztráció kép teszt szöveg
