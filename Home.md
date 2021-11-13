@@ -17,7 +17,7 @@ WebApplication lesz a projekt/"webshop"
 A kód Java nyelven fog íródni
 Programok amik használva lesznek:
 * NetBeans 8.2 (Backend - Java)
-* MySQL Workbench (még nem, de ezen fogunk tanulni is elvileg, illetve még eldönti pontosan a DB-Dev)
+* MySQL Workbench (DB)
 * Brackets/VSCode (Frontend - HTML5/CSS/JS)
 
 ***
