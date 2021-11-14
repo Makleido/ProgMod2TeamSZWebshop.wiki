@@ -6,7 +6,7 @@
 | Partnerek létrehozása | Létre lehet hozni egy adott partner egyedet | A partner(ek) tulajdonságainak megadásával létrehoz egy vagy több partnert, amit elment | ADMIN | [Partnerek létrehozása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Partnerek-l%C3%A9trehoz%C3%A1sa) |
 | Gyártók létrehozása | Létre lehet hozni egy adott gyártó egyedet | A gyártó(k) tulajdonságainak megadásával létrehozható és menthető egyed(ek) | ADMIN | [Gyártók létrehozása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Gy%C3%A1rt%C3%B3k-l%C3%A9trehoz%C3%A1sa) |
 | Szervizek létrehozása | Létre lehet hozni egy adott szerviz egyedet | A szerviz(ek) adatainak megadásával lehet létrehozni egy vagy több szerviz egyedet az adatbázisba | ADMIN | [Szervizek létrehozása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Szervizek-l%C3%A9trehoz%C3%A1sa) |
-| Termékek listázása | Az admin megnézheti a termékek listáját | Egy gombra kattintva egy másik oldalon kilistázza a termékeket | ADMIN | [Termékek listázása kép]() |
+| Termékek listázása | Az admin megnézheti a termékek listáját | Egy gombra kattintva egy másik oldalon kilistázza a termékeket | ADMIN | [Termékek listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Term%C3%A9kek-list%C3%A1z%C3%A1sa) |
 | Partnerek listázása | Az admin megnézheti a partnerek listáját | Egy gombra kattintva másik oldalon kilistázza a partnereket | ADMIN | [Partnerek listázása kép]() |
 | Gyártók listázása | Az admin megnézheti a gyártók listáját | Egy gombra kattintva másik oldalon kilistázza a gyártókat | ADMIN | [gyártók listázása kép]() |
 | Szervizek listázása | Az admin megnézheti a szervizek listáját | Egy gombra kattintva másik oldalon kilistázza a szervizeket | ADMIN | [Szervizek listázása kép]() |
