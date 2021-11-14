@@ -8,7 +8,7 @@
 | Szervizek létrehozása | Létre lehet hozni egy adott szerviz egyedet | A szerviz(ek) adatainak megadásával lehet létrehozni egy vagy több szerviz egyedet az adatbázisba | ADMIN | [Szervizek létrehozása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Szervizek-l%C3%A9trehoz%C3%A1sa) |
 | Termékek listázása | Az admin megnézheti a termékek listáját | Egy gombra kattintva egy másik oldalon kilistázza a termékeket | ADMIN | [Termékek listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Term%C3%A9kek-list%C3%A1z%C3%A1sa) |
 | Partnerek listázása | Az admin megnézheti a partnerek listáját | Egy gombra kattintva másik oldalon kilistázza a partnereket | ADMIN | [Partnerek listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Partnerek-list%C3%A1z%C3%A1sa) |
-| Gyártók listázása | Az admin megnézheti a gyártók listáját | Egy gombra kattintva másik oldalon kilistázza a gyártókat | ADMIN | [gyártók listázása kép]() |
+| Gyártók listázása | Az admin megnézheti a gyártók listáját | Egy gombra kattintva másik oldalon kilistázza a gyártókat | ADMIN | [Gyártók listázása kép]() |
 | Szervizek listázása | Az admin megnézheti a szervizek listáját | Egy gombra kattintva másik oldalon kilistázza a szervizeket | ADMIN | [Szervizek listázása kép]() |
 | Termékek megtekintése | A főoldalaknál meg lehet tekinteni a termékeket, amik fel vannak töltve | A termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük | USER | [Termékek oldala kép]() |
 | Menüpontok működése | Működnek a menüpontok és lehet lépkedni a weblapon | A menüpontokra kattintva tudunk navigálni | USER | [Főoldal kép]() |
