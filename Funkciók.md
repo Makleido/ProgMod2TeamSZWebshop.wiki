@@ -11,8 +11,8 @@
 | Gyártók listázása | Az admin megnézheti a gyártók listáját | Egy gombra kattintva másik oldalon kilistázza a gyártókat | ADMIN | [Gyártók listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Gy%C3%A1rt%C3%B3k-list%C3%A1z%C3%A1sa) |
 | Szervizek listázása | Az admin megnézheti a szervizek listáját | Egy gombra kattintva másik oldalon kilistázza a szervizeket | ADMIN | [Szervizek listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Szervizek-list%C3%A1z%C3%A1sa) |
 | Termékek megtekintése | A főoldalaknál meg lehet tekinteni a termékeket, amik fel vannak töltve | A termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük | USER | [Termékek oldala kép]() |
-| Menüpontok működése | Működnek a menüpontok és lehet lépkedni a weblapon | A menüpontokra kattintva tudunk navigálni | USER | [Főoldal kép]() |
-| Főoldal | Felhasználó számára GUI | Ha bejelentkezik egy felhasználó, ezt fogja elsőnek látni | USER | [Főoldal kép]() |
+| Menüpontok működése | Működnek a menüpontok és lehet lépkedni a weblapon | A menüpontokra kattintva tudunk navigálni | USER | [Menüpontok kép]() |
+| Főoldal | Felhasználó számára GUI | Ha bejelentkezik egy felhasználó, ezt fogja elsőnek látni | USER | [Főoldal kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/F%C5%91oldal) |
 
 ***
 
