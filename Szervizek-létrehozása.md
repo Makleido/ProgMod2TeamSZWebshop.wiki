@@ -1,1 +1,3 @@
+![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/szervizmentese.PNG)
+
 A szerviz(ek) adatainak megadásával lehet létrehozni egy vagy több szerviz egyedet az adatbázisba. Az adminnak van lehetősége törölni a szerviz egyedeket az adatbázisból (pl. ha megszűnik a szerviz vagy lejárt a szerződés és nem hosszabbítjuk meg). A felhasználóknak van lehetőségük az oldal által hirdetett szervizek közül választani és felkeresni azt, ahol a vásárolt termékek javítására van lehetőség, ha van rá garancia.
