@@ -1,0 +1,1 @@
+A gyártó(k) tulajdonságainak megadásával létrehozható és menthető egyed(ek).
