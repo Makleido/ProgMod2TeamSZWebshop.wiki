@@ -1,4 +1,4 @@
-| Megnevezés | Feladata | Használata | Hozzáférés (User/Admin) | Megtekintés |
+| Megnevezés | Feladata | Használata (röviden) | Hozzáférés (User/Admin) | Megtekintés |
 | ---------- | -------- | ---------- | ----------------------- | ----------- |
 | Regisztráció | Felhasználók regisztrációja név-email-jelszóval | Meg kell adni egy felhasználó nevet, emailt és jelszót, amit titkosít és ellenőriz hogy létezik-e már, ha nem akkor menti a program | USER | [Regisztráció kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Regisztr%C3%A1ci%C3%B3-k%C3%A9p) |
 | Bejelentkezés | Felhasználók bejelentkezhetnek név-jelszó párossal, ugyan így az admin is | Meg kell adni a felhasználó nevet és jelszót amit titkosít, ellenőriz a program és vissza adja a profilt, ha felhasználó, és az admin felületet, ha admin | USER/ADMIN | [Bejelentkezés kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Bejelentkez%C3%A9s-k%C3%A9p) |
