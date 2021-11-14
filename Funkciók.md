@@ -1,7 +1,7 @@
 | Megnevezés | Feladata | Használata | Hozzáférés (User/Admin) | Megtekintés |
 | ---------- | -------- | ---------- | ----------------------- | ----------- |
 | Regisztráció | Felhasználók regisztrációja név-email-jelszóval | Meg kell adni egy felhasználó nevet, emailt és jelszót, amit titkosít és ellenőriz hogy létezik-e már, ha nem akkor menti a program | USER | [Regisztráció kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Regisztr%C3%A1ci%C3%B3-k%C3%A9p) |
-| Bejelentkezés | Felhasználók bejelentkezhettnek név-jelszó párossal, ugyan így az admin is | Be kell adni a felhasználó nevet és jelszót amit titkosít, ellenőriz a program és vissza adja a profilt ha felhasználó, és az admin felületet ha admin | USER/ADMIN | [Bejelentkezés kép]() |
+| Bejelentkezés | Felhasználók bejelentkezhettnek név-jelszó párossal, ugyan így az admin is | Be kell adni a felhasználó nevet és jelszót amit titkosít, ellenőriz a program és vissza adja a profilt ha felhasználó, és az admin felületet ha admin | USER/ADMIN | [Bejelentkezés kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Bejelentkez%C3%A9s-k%C3%A9p) |
 | Termékek létrehozása | Létre lehet hozni egy adott terméket | a termékek tulajdonságaiak megadásával létrehoz egy termék egyedet amit ment | ADMIN | [Termékek létrehozása kép]() |
 | Partnerek létrehozása | Létre lehet hozni egy adott partner egyedet | a partnerek tulajdonságainak megadásával létrehoz egy partnert, amit elment és olvasható | ADMIN | [Partnerek létrehozása kép]() |
 | Gyártók létrehozása | Létre lehet hozni egy adott gyártó egyedet | a gyártók tulajdonságainak megadásával létrehozható és menthető egyed | ADMIN | [Gyártók létrehozása kép]() |
