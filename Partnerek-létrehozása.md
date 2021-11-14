@@ -1,0 +1,1 @@
+A partner(ek) tulajdonságainak megadásával létrehoz egy vagy több partnert, amit elment.
