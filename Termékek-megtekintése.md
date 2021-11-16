@@ -2,4 +2,4 @@
 
 ![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/TermekSzures.PNG)
 
-A termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük.
+A termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük. Alaphelyzetben a szűrőn a "minden termék" jelölő pont van bejelölve, hogy a felhasználó első körben minden terméket lásson, de ezt később változtathatja, és alapértelmezetten ár szerint növekvő sorrendben vannak a termékek. A jelölő pontos megoldás miatt az előbbit leszámítva csak egy termék kategóriát választhat ki a felhasználó. Lehetőség van ár szerint csökkenő vagy növekvő sorba rendezni a termékeket. A szűrés gombra kattintva állítjuk be a szűrési paramétereket. Van lehetőségünk név szerint is keresni a termékek között, de amikor az összes termék ki van választva, olyankor a keresett termék neve egyezhet más termék nevével is, ebben az esetben azt is mutatja majd.
