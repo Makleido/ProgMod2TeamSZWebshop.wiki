@@ -1,3 +1,3 @@
 ![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/PartnerLista.jpg)
 
-Egy gombra kattintva másik oldalon kilistázza a partnereket.
+Az admin a "partnerek listázása" gombra kattintva láthatja a partnerek listáját, ahol a nevüket, elérhetőségüket, és adószámukat láthatja.
