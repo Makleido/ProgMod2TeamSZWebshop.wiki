@@ -1,4 +1,8 @@
-# [ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
+#(Version: 2)
+
+#(Version: 1)
+
+## [ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
 ![ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
