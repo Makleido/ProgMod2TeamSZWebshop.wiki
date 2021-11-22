@@ -1,6 +1,6 @@
 # (Version: 2)
 
-## [ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
+## [ER Diagram (Version: 2)](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
 ![ER Duagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
@@ -12,7 +12,7 @@
 
 # (Version: 1)
 
-## [ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDiaOLD.png)
+## [ER Diagram (Version: 1)](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDiaOLD.png)
 
 ![ER Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDiaOLD.png)
 
