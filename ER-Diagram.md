@@ -6,7 +6,40 @@
 
 | ENTITY | ATTRIBUTE | TYPE | OTHER |
 | ------ | --------- | ---- | ----- |
-|  |  |  |  |
+| Termek | TID | INT | Unique, Auto Increment |
+|  | Nev | VARCHAR | Unique, NOT NULL |
+|  | Kep | VARCHAR | NOT NULL |
+|  | Leiras | VARCHAR | NOT NULL |
+|  | AR | INT | NOT NULL |
+|  | Keszlet | SHORTINT | NOT NULL |
+| Partner | PID | INT | Unique, Auto Increment |
+|  | Nev | VARCHAR | Unique |
+|  | Kapcsolat | VARCHAR | NOT NULL |
+|  | Adoszam | CHAR(11) |  |
+| Gyarto | GyID | INT | Unique, Auto Increment |
+|  | Nev | VARCHAR | Unique NOT NULL |
+|  | Kapcsolat | VARCHAR | NOT NULL |
+|  | GyartoiGarancia | SHORTINT | NOT NULL |
+| Szerviz | SzID | INT | Unique, Auto Increment |
+|  | Nev | VARCHAR | Unique, NOT NULL |
+|  | Kapcsolat | VARCHAR | NOT NULL |
+| Kategoria | KatID | INT | Unique, Auto Increment {ADMIN FELADAT} |
+| (beégetettek) | Nev | VARCHAR | NOT NULL |
+| Vevo | VID | INT | Unique, Auto Increment |
+|  | Nev | VARCHAR | NOT NULL, Unique |
+|  | Email | VARCHAR | NOT NULL, Unique |
+|  | Password | VARCHAR | NOT NULL |
+|  | SzamlazasiCim | VARCHAR |  |
+|  | Adoszam | CHAR(11) |  |
+| Vasarlas | Sorszam | INT | Unique, Auto Increment |
+|  | VevoNev | VARCHAR | Unique |
+|  | FizetesiMod | SHORTINT | NOT NULL |
+| (mindig van) | Szamla | SHORTINT | NOT NULL |
+|  | Datum | VARCHAR | NOT NULL |
+|  | Iranyitoszam | CHAR(4) | NOT NULL |
+|  | Varos | VARCHAR | NOT NULL |
+|  | UtcaHazSzam | VARCHAR | NOT NULL |
+| (termék-ár, mennyiség) | EGYEB | VARCHAR | NOT NULL |
 
 ***
 
