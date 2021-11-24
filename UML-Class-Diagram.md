@@ -8,6 +8,58 @@
 
 | CLASS | ATTRIBUTE | TYPE | +-# | DESCRIPTION |
 | ----- | --------- | ---- | --- | ----------- |
+| Vevő | VID | Integer | # | Vevő azonosító |
+|  | Name | String | - | Egy unique felhasználó név |
+|  | Password | String | - | titkosított string |
+|  | Cim | String | - | Vevő címe |
+|  | Adoszam | String | - | Adószám |
+|  | TorzsVasarlo | Boolean | - | Ha törzsvásárló, akkor az |
+|  | getVevoAdatok | method | + | Vásárló profilja |
+|  | register | method | + | Vásárló regisztrálása |
+|  | login | method | + | Vásárló és admin bejelentkezés |
+| Admin | Name | String | - | Admin felhasználónév |
+|  | Password | String | - | Admin jelszava |
+|  | Code | String | - | Esetleges biztonsági intézkedés szükség esetén |
+|  | createSzerviz | method | - | Szervíz egyed létrehouása |
+|  | createGyarto | method | - | Gyártó egyed létrehozása |
+|  | createPartner | method | - | Partner egyed létrehozása |
+|  | createTermek | method | - | Termék egyed létrehozása |
+| Kategoria | KatID | Integer | # | Kategória azonosító |
+|  | KatName | String | - | Kategória neve |
+|  | getKatAdatok | method | + | Kategória adatainak lekérése |
+| Szerviz | SZID | Integer | - | Szerviz azonosító |
+|  | Name | String | - | Szervíz neve |
+|  | Elerhetoseg | String | - | Szervíz elérhetőségei |
+|  | getSzervizAdatok | method | + | Szerviz adatainak lekérése |
+| Gyarto | GyID | Integer | # | Gyártó azonosító |
+|  | Name | String | - | Gyártó neve |
+|  | Elérhetőség | String | - | Gyártó elérhetősége |
+|  | GyartoiGarancia | Boolean | - | Gyártó vállal e garanciát |
+|  | getGyartoAdatok | method | + | Gyártó adatainak lekérése |
+| Partner | PID | Integer | # | Partner azonosító |
+|  | Name | String | - | Partner neve |
+|  | Adoszam | String | - | Partner adószáma |
+|  | Elerhetoseg | String | - | Partner elérhetősége |
+|  | getPartnerAdatok | method | + | Partner adatainak lekérése |
+| Termek | TID | Integer | # | Termék azonosító |
+|  | Name | String | - | Termék neve |
+|  | Desc | String | - | Termék leírása |
+|  | Price | Integer | - | Termék ára |
+|  | Stock | Boolean | - | Termék raktáron van-e |
+|  | Img | String | - | Termék képének url-je |
+|  | getTermekAdatok | method | + | Termék adatainak lekérése |
+| Vasarlas | Sorszam | Integer | # | Számla azonosítója |
+|  | VevoNev | String | - | Vásárló neve |
+|  | Fizmod | Integer | - | Fizetési mód |
+|  | EladasiDatum | String | - | Eladási dátum |
+|  | Szamla | Boolean | - | Számla van-e |
+|  | Osszeg | Integer | - | Vásárolt termékek árának összege |
+|  | EGYEB | String | - | Tételek listázása |
+| (vevo) | Cim adatok |  |  |  |
+|  | Irszam | String | - | Iránítószám |
+|  | Varos | String | - | Város/falu |
+|  | UtcaHSzam | String | - | lakcim |
+|  | Vasarlas | method | + | Termékek vásárlása |
 
 ***
 
