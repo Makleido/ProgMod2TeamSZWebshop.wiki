@@ -4,6 +4,8 @@
 
 ![ER Duagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/ERDia.png)
 
+***
+
 | ENTITY | ATTRIBUTE | TYPE | OTHER |
 | ------ | --------- | ---- | ----- |
 | Termek | TID | INT | Unique, Auto Increment |
