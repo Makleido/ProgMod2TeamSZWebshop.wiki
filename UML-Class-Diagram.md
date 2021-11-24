@@ -1,5 +1,16 @@
 # (Version: 2)
 
+## [Class Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/WebShopClassV2Dia.drawio.png)
+
+![Class Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/WebShopClassV2Dia.drawio.png)
+
+***
+
+| CLASS | ATTRIBUTE | TYPE | +-# | DESCRIPTION |
+| ----- | --------- | ---- | --- | ----------- |
+
+***
+
 # (Version: 1)
 
 ## [Class Diagram](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/ER-UML/WebShopClassDiaEredetiJavított.drawio.png)
