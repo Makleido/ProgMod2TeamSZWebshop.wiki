@@ -1,3 +1,3 @@
 ![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/regisztraciooldal.png)
 
-Meg kell adni egy felhasználó nevet, emailt és jelszót, amit titkosít és ellenőriz hogy létezik-e már, ha nem akkor menti a program. Admin fiókot regisztrálni nem lehet, azt csak manuálisan lehet létrehozni egy külön adatbázisban. Nincsenek kizárt nevek, viszont mégis vannak szavak, amelyeket nem lehet megadni, pl. drop, update, insert.
+Meg kell adni egy felhasználó nevet, emailt és jelszót, amit titkosít és ellenőriz hogy létezik-e már, ha nem, akkor menti a program. Ezek mellett biztonsági felhasználó kérdéseket is meg kell adni, amit a felhasználó adhat meg tetszőlegesen, ez abban segít, hogy ha új jelszót kell kérnünk, akkor ezzel is igazoljuk magunkat. Admin fiókot regisztrálni nem lehet, azt csak manuálisan lehet létrehozni egy külön adatbázisban. Nincsenek kizárt nevek, viszont mégis vannak szavak, amelyeket nem lehet megadni, pl. drop, update, insert.
