@@ -1,4 +1,4 @@
-![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/TermekekSite.PNG)
+![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/termekekoldal.png)
 
 ![](https://github.com/KDMashy/ProgMod2TeamSZWebshop/blob/main/functionImage/TermekSzures.PNG)
 
