@@ -13,6 +13,7 @@
 | Szervizek listázása | Az admin megnézheti a szervizek listáját | Egy gombra kattintva másik oldalon kilistázza a szervizeket | ADMIN | [Szervizek listázása kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Szervizek-list%C3%A1z%C3%A1sa) |
 | Termék oldal | A főoldalaknál meg lehet nyitni a termék oldalt | A termékek menüpontra kattintva behozza a termékek oldalát, ahol kilistázza a termékeket és később lehet szűrni is köztük | USER | [Termék oldal kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Term%C3%A9kek-megtekint%C3%A9se) |
 | Menüpontok | Ezek által lehet lépkedni a weblapon | A menüpontokra kattintva tudunk navigálni az oldalak között | USER | [Menüpontok kép](https://github.com/KDMashy/ProgMod2TeamSZWebshop/wiki/Men%C3%BCpontok-k%C3%A9p) |
+| Lábléc | Az oldalak alján található | Fontos információkkal látja a felhasználókat | USER | [Lábléc kép]() |
 
 ***
 
