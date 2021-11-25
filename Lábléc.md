@@ -1,1 +1,1 @@
-asd
+Fontos információkkal látja a felhasználókat. Pl. a számtech üzlet pontos helyét (város, cím, stb.), és egyéb elérhetőségeket, hogy megkönnyítsék a felhasználó dolgát és ezzel együtt az oldal fejlesztőinek a dolgát is (pl. ha a felhasználónak van valami fontos észrevétele az oldallal vagy egy termékkel kapcsolatban).
